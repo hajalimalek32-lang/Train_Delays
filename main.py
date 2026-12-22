@@ -1,11 +1,4 @@
-import requests
 
-url = "https://api.open-meteo.com/v1/forecast?latitude=51.23&longitude=6.78&current=temperature_2m"
-
-response = requests.get(url)
-data = response.json()
-
-print(data["current"]["temperature_2m"])
 
 
 # Load the tool that lets Python talk to websites
@@ -16,7 +9,7 @@ cities = {
     "Düsseldorf": (51.23, 6.78),
     "Essen": (51.46, 7.01),
     "Köln": (50.94, 6.96),
-}
+    "Dortmund": (51.51, 7.47),  # my fourth city}
 
 # Repeat the indented lines once for each city
 for name, (lat, lon) in cities.items():
