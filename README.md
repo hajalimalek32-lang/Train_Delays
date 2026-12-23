@@ -4,7 +4,7 @@ A Python project that collects live departures at Essen hbf from VRR, saves them
 # How to run
 1) Install the library: `python3 -m pip install requests`
 2) Collect departures: `python3 departures.py`
-)See the results: `python3 analyze.py`
+3)See the results: `python3 analyze.py`
 
 # What I learned
 Using an API and reading JSON
